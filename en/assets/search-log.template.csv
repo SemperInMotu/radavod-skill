@@ -1,0 +1,2 @@
+log_id,date,source_or_archive,shelfmark_or_url,query_and_variants,scope_checked,result_status,findings_summary,next_action
+L001,YYYY-MM-DD,Zhnivo (db.zhnivo.com),https://db.zhnivo.com/,"Surname*; uyezd/district","all types","0 записей | найдено N | недоступно (403/таймаут/логин) | не проверено | ошибка запроса","Short summary of the find, environment error, or confirmation of a negative result","Next step"
